@@ -91,13 +91,14 @@ def load_games(path: Path) -> list[dict[str, str]]:
     between the same two players, on the same day and in the same discipline,
     are added into one score. A level score is kept: each player takes half
     the racks or balls, and neither is given the win. A row whose note
-    contains Aufgabe is left out of the fit. A club 8-ball, 9-ball
-    or 10-ball is weighted by the winner's racks divided by the race length
-    in club_sets.cfg: a 5:4 in 9-ball is 5/7, and 8-ball and 10-ball use 5.
-    14/1 still adds both players' balls. League rows are left
-    as scraped. TournamentApp open-tournament matches (Sanwald Cup, BULL
-    CUP, Stuttgart, Pfullingen, …) are added after that, joined to a
-    Pass-Nr. only through data/tournamentapp_identity.csv.
+    contains Aufgabe is left out of the fit. Every 8-ball, 9-ball and
+    10-ball, club or official, is weighted by the winner's racks divided
+    by the race length in club_sets.cfg: a 5:4 in 9-ball is 5/7, a race
+    to 4 in 10-ball is 4/5, and 8-ball and 10-ball use 5. 14/1 adds both
+    players' balls and divides by 70. TournamentApp open-tournament
+    matches (Sanwald Cup, BULL CUP, Stuttgart, Pfullingen, …) are added
+    after that, joined to a Pass-Nr. only through
+    data/tournamentapp_identity.csv.
     """
     with path.open(newline="", encoding="utf-8-sig") as handle:
         rows = list(csv.DictReader(handle))
@@ -422,11 +423,12 @@ def load_set_lengths(path: Path | None = None) -> dict[str, float]:
 
 
 def _set_weight(discipline: str, taken: int, conceded: int) -> float:
-    """Weight a club set by the winner's score over the race length.
+    """Weight a match by the winner's score over the reference race length.
 
-    8-ball and 10-ball race to 5, 9-ball to 7. A 5:4 in 9-ball is 5/7.
-    A winner who runs past that length weighs more than 1. 14/1 still
-    adds both players' balls and divides by 70.
+    The lengths in club_sets.cfg apply to every source. 8-ball and 10-ball
+    use 5, 9-ball uses 7, so a 5:4 in 9-ball is 5/7 and a race to 4 in
+    10-ball is 4/5. A winner who runs past that length weighs more than 1.
+    14/1 adds both players' balls and divides by 70.
     """
     length = SET_LENGTHS.get(discipline.lower())
     if not length:
@@ -554,13 +556,24 @@ def assign_weights(
 
 
 def _row_weight(row: dict[str, str]) -> float:
+    """Race-length weight. A stored game_weight wins; otherwise it is derived.
+
+    Club rows store the weight. League, Einzel and TournamentApp rows do
+    not, so the same lengths in club_sets.cfg are applied to their score.
+    A row with no score, such as a 0:0 forfeit, keeps weight 1.
+    """
     text = (row.get("game_weight") or "").strip()
-    if not text:
+    if text:
+        try:
+            return float(text)
+        except ValueError:
+            pass
+    discipline = row.get("discipline", "").strip()
+    straight = row.get("straight_pool_punkte", "") if discipline == "14/1e" else ""
+    parsed = _score_pair(straight.strip()) or _score_pair(row.get("frame_score", "").strip())
+    if parsed is None:
         return 1.0
-    try:
-        return float(text)
-    except ValueError:
-        return 1.0
+    return _set_weight(discipline, parsed[0], parsed[1])
 
 
 def _score_pair(text: str) -> tuple[int, int] | None:

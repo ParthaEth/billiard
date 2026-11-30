@@ -27641,3 +27641,134 @@ t_id,event_date,tab_id,round,match_code,match_id,end_stamp,discipline,player1,pl
 3112,16.11.2026,4965,winner-round-3,WR3-002,188511,16.11 23:14,9-Ball,Di Noia David,120781,3,Kupfer Thomas,118343,4,Sanwald Cup
 3112,16.11.2026,4965,winner-round-3,WR3-003,188512,16.11 23:50,9-Ball,Spanoudakis Marinos,116992,4,Curcio Giuseppe,100120,3,Sanwald Cup
 3112,16.11.2026,4965,winner-round-3,WR3-004,188513,16.11 23:15,9-Ball,Kirli Tahsin,100233,3,Waldecker Dennis,121726,4,Sanwald Cup
+3046,20.11.2026,4867,beginner-round,BR-002,188669,20.11 20:52,10-Ball,Londero Denis,137326,1,Krüger Thomas,127085,4,10-Ball BULL CUP 2026
+3046,20.11.2026,4867,beginner-round,BR-003,188670,20.11 20:35,10-Ball,Dauner Martin,125358,0,Di Noia David,120781,4,10-Ball BULL CUP 2026
+3046,20.11.2026,4867,beginner-round,BR-004,188671,20.11 20:35,10-Ball,Heydarpour Saeid,122435,4,Pfeiffer Reinhard,137322,1,10-Ball BULL CUP 2026
+3046,20.11.2026,4867,beginner-round,BR-005,188672,20.11 20:30,10-Ball,Kupfer Thomas,118343,4,Mungiuri Patrick,101612,1,10-Ball BULL CUP 2026
+3046,20.11.2026,4867,beginner-round,BR-006,188673,20.11 20:52,10-Ball,Porcic Edin,121408,4,Dizdarevic Muho,131453,3,10-Ball BULL CUP 2026
+3046,20.11.2026,4867,beginner-round,BR-007,188674,20.11 21:00,10-Ball,Knittel Andreas,125359,1,Graner Thomas,128594,4,10-Ball BULL CUP 2026
+3046,20.11.2026,4867,beginner-round,BR-008,188675,20.11 21:07,10-Ball,Kirli Tahsin,100233,4,Dikici Erdem,129281,2,10-Ball BULL CUP 2026
+3046,20.11.2026,4867,final,F-001,188694,21.11 00:47,10-Ball,Mungiuri Patrick,101612,4,Kirli Tahsin,100233,5,10-Ball BULL CUP 2026
+3046,20.11.2026,4867,loser-qualification,LQ-001,188684,20.11 22:03,10-Ball,Londero Denis,137326,1,Porcic Edin,121408,4,10-Ball BULL CUP 2026
+3046,20.11.2026,4867,loser-qualification,LQ-002,188685,20.11 22:24,10-Ball,Pfeiffer Reinhard,137322,2,Graner Thomas,128594,4,10-Ball BULL CUP 2026
+3046,20.11.2026,4867,loser-qualification,LQ-003,188686,20.11 22:03,10-Ball,Mungiuri Patrick,101612,4,Krüger Thomas,127085,0,10-Ball BULL CUP 2026
+3046,20.11.2026,4867,loser-qualification,LQ-004,188687,20.11 22:42,10-Ball,Dikici Erdem,129281,2,Heydarpour Saeid,122435,4,10-Ball BULL CUP 2026
+3046,20.11.2026,4867,loser-round-1,LR1-002,188681,20.11 21:20,10-Ball,Dauner Martin,125358,0,Pfeiffer Reinhard,137322,4,10-Ball BULL CUP 2026
+3046,20.11.2026,4867,loser-round-1,LR1-003,188682,20.11 21:26,10-Ball,Mungiuri Patrick,101612,4,Dizdarevic Muho,131453,0,10-Ball BULL CUP 2026
+3046,20.11.2026,4867,loser-round-1,LR1-004,188683,20.11 21:59,10-Ball,Knittel Andreas,125359,0,Dikici Erdem,129281,4,10-Ball BULL CUP 2026
+3046,20.11.2026,4867,quarter-final,QF-001,188688,20.11 23:28,10-Ball,Sce Carlo,100345,5,Graner Thomas,128594,1,10-Ball BULL CUP 2026
+3046,20.11.2026,4867,quarter-final,QF-002,188689,20.11 23:25,10-Ball,Di Noia David,120781,2,Mungiuri Patrick,101612,5,10-Ball BULL CUP 2026
+3046,20.11.2026,4867,quarter-final,QF-003,188690,20.11 23:49,10-Ball,Kupfer Thomas,118343,2,Heydarpour Saeid,122435,5,10-Ball BULL CUP 2026
+3046,20.11.2026,4867,quarter-final,QF-004,188691,20.11 23:28,10-Ball,Kirli Tahsin,100233,5,Porcic Edin,121408,3,10-Ball BULL CUP 2026
+3046,20.11.2026,4867,semi-final,SF-001,188692,21.11 00:07,10-Ball,Sce Carlo,100345,3,Mungiuri Patrick,101612,5,10-Ball BULL CUP 2026
+3046,20.11.2026,4867,semi-final,SF-002,188693,21.11 00:46,10-Ball,Heydarpour Saeid,122435,2,Kirli Tahsin,100233,5,10-Ball BULL CUP 2026
+3046,20.11.2026,4867,winner-round-1,WR1-001,188676,20.11 21:39,10-Ball,Sce Carlo,100345,4,Krüger Thomas,127085,1,10-Ball BULL CUP 2026
+3046,20.11.2026,4867,winner-round-1,WR1-002,188677,20.11 21:16,10-Ball,Di Noia David,120781,4,Heydarpour Saeid,122435,2,10-Ball BULL CUP 2026
+3046,20.11.2026,4867,winner-round-1,WR1-003,188678,20.11 21:37,10-Ball,Kupfer Thomas,118343,4,Porcic Edin,121408,3,10-Ball BULL CUP 2026
+3046,20.11.2026,4867,winner-round-1,WR1-004,188679,20.11 21:33,10-Ball,Graner Thomas,128594,1,Kirli Tahsin,100233,4,10-Ball BULL CUP 2026
+3113,23.11.2026,4966,beginner-round,BR-001,188760,23.11 20:38,9-Ball,Topic Stipe,100086,0,Kirli Tahsin,100233,4,Sanwald Cup
+3113,23.11.2026,4966,beginner-round,BR-002,188761,23.11 20:54,9-Ball,Reich Michael,108457,1,Radunovic Danilo,100006,4,Sanwald Cup
+3113,23.11.2026,4966,beginner-round,BR-006,188765,23.11 20:45,9-Ball,Dragicevic Mladen,128917,4,Schulz Tobias,100895,0,Sanwald Cup
+3113,23.11.2026,4966,beginner-round,BR-007,188766,23.11 20:57,9-Ball,Paun Patrick,132981,1,Zillmann Andreas,117205,4,Sanwald Cup
+3113,23.11.2026,4966,beginner-round,BR-010,188769,23.11 20:57,9-Ball,Füess Bernd,103043,3,Dragotta Francesco,132906,4,Sanwald Cup
+3113,23.11.2026,4966,beginner-round,BR-015,188774,23.11 20:46,9-Ball,Decker Armin_,117274,1,Koba Igor,128576,4,Sanwald Cup
+3113,23.11.2026,4966,beginner-round,BR-018,188777,23.11 20:36,9-Ball,Nassar Ahmad,125332,1,Frick Ruben,100135,4,Sanwald Cup
+3113,23.11.2026,4966,beginner-round,BR-022,188781,23.11 20:51,9-Ball,Wagner Dirk,137321,2,Sce Carlo,100345,4,Sanwald Cup
+3113,23.11.2026,4966,beginner-round,BR-023,188782,23.11 20:42,9-Ball,Rech-Linker Stephan,101962,4,Di Noia David,120781,0,Sanwald Cup
+3113,23.11.2026,4966,beginner-round,BR-026,188785,23.11 20:52,9-Ball,Curcio Giuseppe,100120,3,Sannwald Petra,103183,4,Sanwald Cup
+3113,23.11.2026,4966,beginner-round,BR-027,188786,23.11 20:40,9-Ball,Braun Petra,119885,4,Marx Elias,130448,1,Sanwald Cup
+3113,23.11.2026,4966,beginner-round,BR-031,188790,23.11 20:36,9-Ball,Uttenweiler Jörg,168288,0,Marx Oliver,130415,4,Sanwald Cup
+3113,23.11.2026,4966,final,F-001,188882,24.11 03:13,9-Ball,Kirli Tahsin,100233,5,Mahmoudi Armin,119553,0,Sanwald Cup
+3113,23.11.2026,4966,loser-qualification,LQ-001,188872,24.11 01:30,9-Ball,Rech-Linker Stephan,101962,2,Braun Petra,119885,4,Sanwald Cup
+3113,23.11.2026,4966,loser-qualification,LQ-002,188873,24.11 00:28,9-Ball,Marx Oliver,130415,1,Tutucu Yusa,130629,4,Sanwald Cup
+3113,23.11.2026,4966,loser-qualification,LQ-003,188874,24.11 00:28,9-Ball,Miric Kosta,108312,3,Mahmoudi Armin,119553,4,Sanwald Cup
+3113,23.11.2026,4966,loser-qualification,LQ-004,188875,24.11 00:12,9-Ball,Curcio Giuseppe,100120,4,Mnich Denis,101467,2,Sanwald Cup
+3113,23.11.2026,4966,loser-round-1,LR1-001,188792,23.11 21:46,9-Ball,Topic Stipe,100086,2,Reich Michael,108457,4,Sanwald Cup
+3113,23.11.2026,4966,loser-round-2,LR2-001,188824,23.11 22:28,9-Ball,Reich Michael,108457,1,Sce Carlo,100345,4,Sanwald Cup
+3113,23.11.2026,4966,loser-round-2,LR2-003,188826,23.11 21:44,9-Ball,Schulz Tobias,100895,3,Ortmann Alex,128577,4,Sanwald Cup
+3113,23.11.2026,4966,loser-round-2,LR2-004,188827,23.11 21:53,9-Ball,Paun Patrick,132981,2,Heydarpour Saeid,122435,4,Sanwald Cup
+3113,23.11.2026,4966,loser-round-2,LR2-005,188828,23.11 22:05,9-Ball,Füess Bernd,103043,4,Gärttner Michael,104223,2,Sanwald Cup
+3113,23.11.2026,4966,loser-round-2,LR2-008,188831,23.11 22:05,9-Ball,Decker Armin_,117274,1,Rustempasic Adnan,136999,4,Sanwald Cup
+3113,23.11.2026,4966,loser-round-2,LR2-009,188832,23.11 21:53,9-Ball,Nassar Ahmad,125332,4,Dragicevic Mladen,128917,1,Sanwald Cup
+3113,23.11.2026,4966,loser-round-2,LR2-011,188834,23.11 22:18,9-Ball,Wagner Dirk,137321,0,Radunovic Danilo,100006,4,Sanwald Cup
+3113,23.11.2026,4966,loser-round-2,LR2-012,188835,23.11 22:11,9-Ball,Di Noia David,120781,2,Miric Kosta,108312,4,Sanwald Cup
+3113,23.11.2026,4966,loser-round-2,LR2-013,188836,23.11 21:28,9-Ball,Curcio Giuseppe,100120,4,Traub Rüdiger,132982,0,Sanwald Cup
+3113,23.11.2026,4966,loser-round-2,LR2-014,188837,23.11 22:13,9-Ball,Marx Elias,130448,4,Boos Yvonne,137015,1,Sanwald Cup
+3113,23.11.2026,4966,loser-round-2,LR2-016,188839,23.11 21:47,9-Ball,Uttenweiler Jörg,168288,2,Voskar Sinisa,100334,4,Sanwald Cup
+3113,23.11.2026,4966,loser-round-3,LR3-001,188848,23.11 23:03,9-Ball,Sce Carlo,100345,2,Rech-Linker Stephan,101962,4,Sanwald Cup
+3113,23.11.2026,4966,loser-round-3,LR3-002,188849,23.11 22:33,9-Ball,Ortmann Alex,128577,0,Heydarpour Saeid,122435,4,Sanwald Cup
+3113,23.11.2026,4966,loser-round-3,LR3-003,188850,23.11 22:39,9-Ball,Füess Bernd,103043,2,Marx Oliver,130415,4,Sanwald Cup
+3113,23.11.2026,4966,loser-round-3,LR3-004,188851,23.11 22:44,9-Ball,Marx Lukas,136905,3,Rustempasic Adnan,136999,4,Sanwald Cup
+3113,23.11.2026,4966,loser-round-3,LR3-005,188852,23.11 22:18,9-Ball,Nassar Ahmad,125332,4,Stein julian,132904,1,Sanwald Cup
+3113,23.11.2026,4966,loser-round-3,LR3-006,188853,23.11 23:03,9-Ball,Radunovic Danilo,100006,3,Miric Kosta,108312,4,Sanwald Cup
+3113,23.11.2026,4966,loser-round-3,LR3-007,188854,23.11 22:36,9-Ball,Curcio Giuseppe,100120,4,Marx Elias,130448,0,Sanwald Cup
+3113,23.11.2026,4966,loser-round-3,LR3-008,188855,23.11 22:05,9-Ball,Pleic Drazen,136599,0,Voskar Sinisa,100334,4,Sanwald Cup
+3113,23.11.2026,4966,loser-round-4,LR4-001,188856,23.11 23:58,9-Ball,Rech-Linker Stephan,101962,4,Dragotta Francesco,132906,3,Sanwald Cup
+3113,23.11.2026,4966,loser-round-4,LR4-002,188857,23.11 23:11,9-Ball,Heydarpour Saeid,122435,1,Koba Igor,128576,4,Sanwald Cup
+3113,23.11.2026,4966,loser-round-4,LR4-003,188858,23.11 23:12,9-Ball,Marx Oliver,130415,4,Vrakas Athanasios,104724,3,Sanwald Cup
+3113,23.11.2026,4966,loser-round-4,LR4-004,188859,23.11 23:07,9-Ball,Rustempasic Adnan,136999,2,Zillmann Andreas,117205,4,Sanwald Cup
+3113,23.11.2026,4966,loser-round-4,LR4-005,188860,23.11 23:03,9-Ball,Nassar Ahmad,125332,1,Sannwald Petra,103183,4,Sanwald Cup
+3113,23.11.2026,4966,loser-round-4,LR4-006,188861,23.11 23:04,9-Ball,Miric Kosta,108312,4,Grabovac Berislav,100393,0,Sanwald Cup
+3113,23.11.2026,4966,loser-round-4,LR4-007,188862,23.11 23:03,9-Ball,Curcio Giuseppe,100120,4,Kolbasar Necmi,100134,2,Sanwald Cup
+3113,23.11.2026,4966,loser-round-4,LR4-008,188863,23.11 23:07,9-Ball,Voskar Sinisa,100334,4,Pontuti Claudio,100464,1,Sanwald Cup
+3113,23.11.2026,4966,loser-round-5,LR5-001,188868,24.11 00:38,9-Ball,Rech-Linker Stephan,101962,4,Koba Igor,128576,3,Sanwald Cup
+3113,23.11.2026,4966,loser-round-5,LR5-002,188869,23.11 23:58,9-Ball,Marx Oliver,130415,4,Zillmann Andreas,117205,1,Sanwald Cup
+3113,23.11.2026,4966,loser-round-5,LR5-003,188870,23.11 23:38,9-Ball,Sannwald Petra,103183,2,Miric Kosta,108312,4,Sanwald Cup
+3113,23.11.2026,4966,loser-round-5,LR5-004,188871,23.11 23:35,9-Ball,Curcio Giuseppe,100120,4,Voskar Sinisa,100334,2,Sanwald Cup
+3113,23.11.2026,4966,quarter-final,QF-001,188876,24.11 02:03,9-Ball,Kirli Tahsin,100233,5,Braun Petra,119885,1,Sanwald Cup
+3113,23.11.2026,4966,quarter-final,QF-002,188877,24.11 02:36,9-Ball,Shahverdi Mazi,100053,3,Tutucu Yusa,130629,5,Sanwald Cup
+3113,23.11.2026,4966,quarter-final,QF-003,188878,24.11 02:12,9-Ball,Frick Ruben,100135,3,Mahmoudi Armin,119553,5,Sanwald Cup
+3113,23.11.2026,4966,quarter-final,QF-004,188879,24.11 01:33,9-Ball,Kragolnik Dennis,126369,0,Curcio Giuseppe,100120,4,Sanwald Cup
+3113,23.11.2026,4966,semi-final,SF-001,188880,24.11 03:12,9-Ball,Kirli Tahsin,100233,5,Tutucu Yusa,130629,3,Sanwald Cup
+3113,23.11.2026,4966,semi-final,SF-002,188881,24.11 02:32,9-Ball,Mahmoudi Armin,119553,5,Curcio Giuseppe,100120,0,Sanwald Cup
+3113,23.11.2026,4966,winner-round-1,WR1-001,188808,23.11 21:21,9-Ball,Kirli Tahsin,100233,4,Radunovic Danilo,100006,0,Sanwald Cup
+3113,23.11.2026,4966,winner-round-1,WR1-002,188809,23.11 21:32,9-Ball,Miric Kosta,108312,3,Vrakas Athanasios,104724,4,Sanwald Cup
+3113,23.11.2026,4966,winner-round-1,WR1-003,188810,23.11 21:10,9-Ball,Mnich Denis,101467,4,Dragicevic Mladen,128917,1,Sanwald Cup
+3113,23.11.2026,4966,winner-round-1,WR1-004,188811,23.11 21:21,9-Ball,Zillmann Andreas,117205,4,Stein julian,132904,0,Sanwald Cup
+3113,23.11.2026,4966,winner-round-1,WR1-005,188812,23.11 21:24,9-Ball,Pleic Drazen,136599,0,Dragotta Francesco,132906,4,Sanwald Cup
+3113,23.11.2026,4966,winner-round-1,WR1-006,188813,23.11 21:06,9-Ball,Voskar Sinisa,100334,1,Shahverdi Mazi,100053,4,Sanwald Cup
+3113,23.11.2026,4966,winner-round-1,WR1-007,188814,23.11 20:57,9-Ball,Mahmoudi Armin,119553,4,Traub Rüdiger,132982,1,Sanwald Cup
+3113,23.11.2026,4966,winner-round-1,WR1-008,188815,23.11 21:39,9-Ball,Koba Igor,128576,4,Boos Yvonne,137015,3,Sanwald Cup
+3113,23.11.2026,4966,winner-round-1,WR1-009,188816,23.11 21:13,9-Ball,Ortmann Alex,128577,3,Frick Ruben,100135,4,Sanwald Cup
+3113,23.11.2026,4966,winner-round-1,WR1-010,188817,23.11 20:58,9-Ball,Kolbasar Necmi,100134,4,Heydarpour Saeid,122435,3,Sanwald Cup
+3113,23.11.2026,4966,winner-round-1,WR1-011,188818,23.11 21:42,9-Ball,Pontuti Claudio,100464,4,Sce Carlo,100345,1,Sanwald Cup
+3113,23.11.2026,4966,winner-round-1,WR1-012,188819,23.11 21:12,9-Ball,Rech-Linker Stephan,101962,2,Tutucu Yusa,130629,4,Sanwald Cup
+3113,23.11.2026,4966,winner-round-1,WR1-013,188820,23.11 21:34,9-Ball,Marx Lukas,136905,0,Sannwald Petra,103183,4,Sanwald Cup
+3113,23.11.2026,4966,winner-round-1,WR1-014,188821,23.11 21:29,9-Ball,Braun Petra,119885,4,Rustempasic Adnan,136999,1,Sanwald Cup
+3113,23.11.2026,4966,winner-round-1,WR1-015,188822,23.11 20:52,9-Ball,Grabovac Berislav,100393,4,Gärttner Michael,104223,2,Sanwald Cup
+3113,23.11.2026,4966,winner-round-1,WR1-016,188823,23.11 21:27,9-Ball,Marx Oliver,130415,2,Kragolnik Dennis,126369,4,Sanwald Cup
+3113,23.11.2026,4966,winner-round-2,WR2-001,188840,23.11 22:08,9-Ball,Kirli Tahsin,100233,4,Vrakas Athanasios,104724,1,Sanwald Cup
+3113,23.11.2026,4966,winner-round-2,WR2-002,188841,23.11 21:51,9-Ball,Mnich Denis,101467,4,Zillmann Andreas,117205,2,Sanwald Cup
+3113,23.11.2026,4966,winner-round-2,WR2-003,188842,23.11 21:53,9-Ball,Dragotta Francesco,132906,1,Shahverdi Mazi,100053,4,Sanwald Cup
+3113,23.11.2026,4966,winner-round-2,WR2-004,188843,23.11 22:18,9-Ball,Mahmoudi Armin,119553,4,Koba Igor,128576,1,Sanwald Cup
+3113,23.11.2026,4966,winner-round-2,WR2-005,188844,23.11 22:11,9-Ball,Frick Ruben,100135,4,Kolbasar Necmi,100134,1,Sanwald Cup
+3113,23.11.2026,4966,winner-round-2,WR2-006,188845,23.11 22:44,9-Ball,Pontuti Claudio,100464,1,Tutucu Yusa,130629,4,Sanwald Cup
+3113,23.11.2026,4966,winner-round-2,WR2-007,188846,23.11 22:37,9-Ball,Sannwald Petra,103183,1,Braun Petra,119885,4,Sanwald Cup
+3113,23.11.2026,4966,winner-round-2,WR2-008,188847,23.11 21:54,9-Ball,Grabovac Berislav,100393,2,Kragolnik Dennis,126369,4,Sanwald Cup
+3113,23.11.2026,4966,winner-round-3,WR3-001,188864,23.11 22:36,9-Ball,Kirli Tahsin,100233,4,Mnich Denis,101467,3,Sanwald Cup
+3113,23.11.2026,4966,winner-round-3,WR3-002,188865,23.11 23:28,9-Ball,Shahverdi Mazi,100053,4,Mahmoudi Armin,119553,1,Sanwald Cup
+3113,23.11.2026,4966,winner-round-3,WR3-003,188866,23.11 23:19,9-Ball,Frick Ruben,100135,4,Tutucu Yusa,130629,3,Sanwald Cup
+3113,23.11.2026,4966,winner-round-3,WR3-004,188867,23.11 23:15,9-Ball,Braun Petra,119885,1,Kragolnik Dennis,126369,4,Sanwald Cup
+3280,26.11.2026,5263,beginner-round,BR-002,188945,26.11 20:14,Multiball,Yalda Randee Ramzi,120048,4,Rossa Tito,107350,0,Magic-Cup Turnierserie (jeden letzten Do im Monat)
+3280,26.11.2026,5263,beginner-round,BR-003,188946,26.11 20:43,Multiball,Mohamed Adham,136688,4,Barbosa Henrique,108002,2,Magic-Cup Turnierserie (jeden letzten Do im Monat)
+3280,26.11.2026,5263,beginner-round,BR-004,188947,26.11 20:38,Multiball,ceken okan,127053,4,Grigore-Martini M.,116741,1,Magic-Cup Turnierserie (jeden letzten Do im Monat)
+3280,26.11.2026,5263,beginner-round,BR-006,188949,26.11 20:20,Multiball,Severino Claudio,137348,0,Grad Michael,104753,4,Magic-Cup Turnierserie (jeden letzten Do im Monat)
+3280,26.11.2026,5263,beginner-round,BR-007,188950,26.11 20:21,Multiball,Begovic Jasin,123754,4,Dindic Ernad,102947,0,Magic-Cup Turnierserie (jeden letzten Do im Monat)
+3280,26.11.2026,5263,final,F-001,188972,27.11 00:44,Multiball,Yalda Randee Ramzi,120048,4,Grad Michael,104753,2,Magic-Cup Turnierserie (jeden letzten Do im Monat)
+3280,26.11.2026,5263,loser-qualification,LQ-001,188968,26.11 22:42,Multiball,Grad Michael,104753,4,Mohamed Adham,136688,0,Magic-Cup Turnierserie (jeden letzten Do im Monat)
+3280,26.11.2026,5263,loser-qualification,LQ-002,188969,26.11 23:37,Multiball,ceken okan,127053,3,Cetin Orhan,106139,4,Magic-Cup Turnierserie (jeden letzten Do im Monat)
+3280,26.11.2026,5263,loser-round-1,LR1-002,188957,26.11 20:57,Multiball,Barbosa Henrique,108002,3,Grigore-Martini M.,116741,4,Magic-Cup Turnierserie (jeden letzten Do im Monat)
+3280,26.11.2026,5263,loser-round-2,LR2-001,188960,26.11 21:41,Multiball,Rossa Tito,107350,2,Grad Michael,104753,4,Magic-Cup Turnierserie (jeden letzten Do im Monat)
+3280,26.11.2026,5263,loser-round-2,LR2-002,188961,26.11 21:41,Multiball,Grigore-Martini M.,116741,2,Begovic Jasin,123754,4,Magic-Cup Turnierserie (jeden letzten Do im Monat)
+3280,26.11.2026,5263,loser-round-2,LR2-003,188962,26.11 21:35,Multiball,Severino Claudio,137348,1,Gluhovich Leon,132949,4,Magic-Cup Turnierserie (jeden letzten Do im Monat)
+3280,26.11.2026,5263,loser-round-2,LR2-004,188963,26.11 22:24,Multiball,Dindic Ernad,102947,3,ceken okan,127053,4,Magic-Cup Turnierserie (jeden letzten Do im Monat)
+3280,26.11.2026,5263,loser-round-3,LR3-001,188966,26.11 22:17,Multiball,Grad Michael,104753,4,Begovic Jasin,123754,2,Magic-Cup Turnierserie (jeden letzten Do im Monat)
+3280,26.11.2026,5263,loser-round-3,LR3-002,188967,26.11 23:00,Multiball,Gluhovich Leon,132949,1,ceken okan,127053,4,Magic-Cup Turnierserie (jeden letzten Do im Monat)
+3280,26.11.2026,5263,semi-final,SF-001,188970,27.11 00:13,Multiball,Yalda Randee Ramzi,120048,4,Cetin Orhan,106139,1,Magic-Cup Turnierserie (jeden letzten Do im Monat)
+3280,26.11.2026,5263,semi-final,SF-002,188971,27.11 00:13,Multiball,Kappus Thorsten,119863,0,Grad Michael,104753,4,Magic-Cup Turnierserie (jeden letzten Do im Monat)
+3280,26.11.2026,5263,winner-round-1,WR1-001,188952,26.11 20:47,Multiball,Gluhovich Leon,132949,2,Yalda Randee Ramzi,120048,4,Magic-Cup Turnierserie (jeden letzten Do im Monat)
+3280,26.11.2026,5263,winner-round-1,WR1-002,188953,26.11 21:35,Multiball,Mohamed Adham,136688,4,ceken okan,127053,2,Magic-Cup Turnierserie (jeden letzten Do im Monat)
+3280,26.11.2026,5263,winner-round-1,WR1-003,188954,26.11 21:07,Multiball,Kappus Thorsten,119863,4,Grad Michael,104753,2,Magic-Cup Turnierserie (jeden letzten Do im Monat)
+3280,26.11.2026,5263,winner-round-1,WR1-004,188955,26.11 20:57,Multiball,Begovic Jasin,123754,1,Cetin Orhan,106139,4,Magic-Cup Turnierserie (jeden letzten Do im Monat)
+3280,26.11.2026,5263,winner-round-2,WR2-001,188964,26.11 22:14,Multiball,Yalda Randee Ramzi,120048,4,Mohamed Adham,136688,2,Magic-Cup Turnierserie (jeden letzten Do im Monat)
+3280,26.11.2026,5263,winner-round-2,WR2-002,188965,26.11 21:35,Multiball,Kappus Thorsten,119863,4,Cetin Orhan,106139,0,Magic-Cup Turnierserie (jeden letzten Do im Monat)

@@ -28,7 +28,7 @@ RESULTS_URL = (
     "https://billard-bvbw.de/sb_einzelergebnisse.php"
     "?p=999-6-{season}-{tid}----1-1-100000--"
 )
-CANCELLED_RE = re.compile(r"entf[aä]llt", re.I)
+CANCELLED_RE = re.compile(r"entf[aä]llt|abgesagt", re.I)
 BYE_RE = re.compile(r"freilos", re.I)
 STATS_RE = re.compile(
     r"HS:\s*(?P<hs>[^;\s]+).*?Aufn\.:\s*(?P<aufn>[^;\s]+).*?Ø:\s*(?P<gd>[^;\s]+)",
@@ -77,10 +77,49 @@ def clean_player(text: str) -> str:
     return " ".join(text.split()).strip()
 
 
+NAVIGATE_RE = re.compile(
+    r"""sbMeisterschaftNavigate\(\{\s*"e"\s*:\s*(\d+)\s*\}\)[^>]*>(.*?)</a>""", re.S
+)
+TAB_NAMES = {"Details", "Meldungen", "Ergebnisse", "Rangliste", "Turnierbaum"}
+GAME_URL_RE = re.compile(r"^(.*?)#.*-(\d+)$")
+
+
+def game_key(row: dict[str, str]) -> tuple[str, str, frozenset[str]]:
+    """Identity of one Einzel game: tournament page, Partie number, the two players.
+
+    The round label is left out. The site renames rounds once a tournament
+    is over ("3. Verliererrunde" becomes "3. Verliererrunde (Verlierer: 13.)"),
+    and a key with the label in it would store the same game a second time.
+    """
+    url = row.get("report_url") or ""
+    match = GAME_URL_RE.match(url)
+    base, partie = (match.group(1), match.group(2)) if match else (url, row.get("spieltag", ""))
+    return base, partie, frozenset((row.get("home_player", ""), row.get("away_player", "")))
+
+
+def load_seen_games(path: Path) -> set[tuple[str, str, frozenset[str]]]:
+    if not path.exists() or path.stat().st_size == 0:
+        return set()
+    with path.open(newline="", encoding="utf-8-sig") as handle:
+        return {
+            game_key(row)
+            for row in csv.DictReader(handle)
+            if row.get("league") == "Einzel" and row.get("report_url")
+        }
+
+
 def list_tournaments(html: str) -> list[tuple[str, str]]:
     soup = BeautifulSoup(html, "lxml")
     found: list[tuple[str, str]] = []
     seen: set[str] = set()
+    # Current site: <a href="#" onclick="return sbMeisterschaftNavigate({"e":943})">Name</a>.
+    # The unescaped quotes break the attribute for an HTML parser, so read the raw text.
+    for tid, inner in NAVIGATE_RE.findall(html):
+        name = BeautifulSoup(inner, "lxml").get_text(" ", strip=True)
+        if tid in seen or not name or name in TAB_NAMES or CANCELLED_RE.search(name):
+            continue
+        seen.add(tid)
+        found.append((tid, name))
     for anchor in soup.select("a.cc_bluelink"):
         href = anchor.get("href") or ""
         match = re.search(r"sb_meisterschaft\.php\?p=999-6-[^'\"-]+-(\d+)", href)
@@ -264,7 +303,7 @@ def scrape_seasons(
     min_wait: float,
     max_wait: float,
 ) -> None:
-    seen = load_seen_report_urls(csv_path)
+    seen = load_seen_games(csv_path)
     saved = 0
     print(f"Einzel scrape -> {csv_path}")
     print(f"Seasons: {', '.join(seasons)}")
@@ -293,12 +332,12 @@ def scrape_seasons(
             rows = [
                 row
                 for row in parse_results(html, season, name, results_url)
-                if row["report_url"] not in seen
+                if game_key(row) not in seen
             ]
             if rows:
                 append_csv(csv_path, rows)
                 for row in rows:
-                    seen.add(row["report_url"])
+                    seen.add(game_key(row))
                 saved += len(rows)
             wait(min_wait, max_wait)
         print()

@@ -449,7 +449,7 @@ sid,pass_nr,evidence
 130615,368450,"full name, no same-event namesake, Elo consistent, opponent network confirms"
 130618,368707,"full name, no same-event namesake, Elo consistent, opponent network confirms"
 130619,368220,"uncommon full name, no same-event namesake, Elo consistent, network too thin to judge"
-130629,368922,"uncommon full name, no same-event namesake, Elo consistent, network too thin to judge"
+130629,368922,"full name, no same-event namesake, Elo consistent, opponent network confirms"
 130636,249001,"full name, no same-event namesake, Elo consistent, opponent network confirms"
 130639,369216,"uncommon full name, no same-event namesake, Elo consistent, network too thin to judge"
 131206,368811,"full name, no same-event namesake, Elo consistent, opponent network confirms"
