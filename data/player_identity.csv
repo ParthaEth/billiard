@@ -32,8 +32,8 @@ n:freilos|PBC Nagoldtal,,Freilos (PBC Nagoldtal),Freilos,PBC Nagoldtal,PBC Nagol
 p:102278,102278,Andreas Keilmann,Andreas Keilmann,BC Sindelfingen | PBC Freudenstadt,BC Sindelfingen 3 | BC Sindelfingen 5 | PBC Freudenstadt 1,236
 p:101856,101856,Bianca Heneka,Bianca Heneka,PBC Bruchsal,PBC Bruchsal 1 | PBC Bruchsal 2,236
 p:104685,104685,Machmut Turan,Machmut Turan,BC Sindelfingen | PBC Nagoldtal,BC Sindelfingen 2 | BC Sindelfingen 3 | PBC Nagoldtal 1 | PBC Nagoldtal 2,236
+p:356369,356369,Alexander Fischer,Alexander Fischer,Tübinger BC,Tübinger BC | Tübinger BC 1 | Tübinger BC 2,234
 n:freilos|PBC Waldbronn-Karlsbad,,Freilos (PBC Waldbronn-Karlsbad),Freilos,PBC Waldbronn-Karlsbad,PBC Waldbronn-Karlsbad | PBC Waldbronn-Karlsbad 2 | PBC Waldbronn-Karlsbad 3 | PBC Waldbronn-Karlsbad 4,234
-p:356369,356369,Alexander Fischer,Alexander Fischer,Tübinger BC,Tübinger BC | Tübinger BC 1 | Tübinger BC 2,232
 p:100638,100638,Adrian Cabanillas Lora,Adrian Cabanillas Lora,BC Sindelfingen | BSV Shooters Fellbach | PBC Aalen | TV Cannstatt,BC Sindelfingen 2 | BSV Shooters Fellbach 1 | PBC Aalen 1 | TV Cannstatt 1 | TV Cannstatt 2,230
 p:242971,242971,Selim Güzel,Selim Güzel,PP Böblingen,PP Böblingen 1 | PP Böblingen 2,229
 p:100972,100972,Benjamin Eiberger,Benjamin Eiberger,BV Pforzheim,BV Pforzheim | BV Pforzheim 1 | BV Pforzheim 2,228
@@ -358,6 +358,7 @@ p:100156,100156,Hans-Jürgen Bailer,Hans-Jürgen Bailer,PBC Bietigheim-Bissingen
 p:101103,101103,Ingo Fehr,Ingo Fehr,BC Unterteuringen,BC Unterteuringen 1,110
 p:101818,101818,Melanie Henschel,Melanie Henschel,PBC Offenburg,PBC Offenburg 3 | PBC Offenburg 4 | PBC Offenburg 6,110
 p:228532,228532,Osman Büyük,Osman Büyük,BSV Filderstadt,BSV Filderstadt 2 | BSV Filderstadt 3,110
+p:368821,368821,Partha Ghosh,Partha Ghosh,Tübinger BC,Tübinger BC | Tübinger BC 1 | Tübinger BC 2,110
 p:103354,103354,Pascal Nissel,Pascal Nissel,PBC Waghäusel,PBC Waghäusel 1 | PBC Waghäusel 2 | PBC Waghäusel 3,110
 p:104179,104179,Rainer Schönfeld,Rainer Schönfeld,PBC Reutlingen,PBC Reutlingen 1,110
 p:368146,368146,Saeid Heydarpour,Saeid Heydarpour,BC Sindelfingen,BC Sindelfingen 2 | BC Sindelfingen 3,110
@@ -385,7 +386,6 @@ p:353387,353387,Daniela Behrend,Daniela Behrend,Mannheimer BF,Mannheimer BF 3 | 
 n:freilos|BC Feuersee Ludwigsburg,,Freilos (BC Feuersee Ludwigsburg),Freilos,BC Feuersee Ludwigsburg,BC Feuersee Ludwigsburg | BC Feuersee Ludwigsburg 2,107
 p:105051,105051,Georg Winter,Georg Winter,BV Markdorf,BV Markdorf 1 | BV Markdorf 2,107
 p:100008,100008,Luciano Abruzzese,Luciano Abruzzese,BV Markdorf,BV Markdorf 2 | BV Markdorf 3,107
-p:368821,368821,Partha Ghosh,Partha Ghosh,Tübinger BC,Tübinger BC | Tübinger BC 1 | Tübinger BC 2,107
 p:104870,104870,Tobias Walz,Tobias Walz,PBC Nagoldtal,PBC Nagoldtal 1 | PBC Nagoldtal 2 | PBC Nagoldtal 3,107
 p:221926,221926,Valentin Marten,Valentin Marten,BC Neckarsulm,BC Neckarsulm 1,107
 p:248469,248469,Fabian Metz,Fabian Metz,CC Karlsruhe,CC Karlsruhe 1 | CC Karlsruhe 2,106
@@ -1453,6 +1453,7 @@ n:alexander mack|PBC Schwäbisch-Hall,,Alexander Mack (PBC Schwäbisch-Hall),Ale
 n:andreas beyerle|PBC Bad Saulgau,,Andreas Beyerle,Andreas Beyerle,PBC Bad Saulgau,PBC Bad Saulgau 4 | PBC Bad Saulgau 5,35
 n:carsten kempf|BF Weinheim-Viernheim,,Carsten Kempf,Carsten Kempf,BF Weinheim-Viernheim,BF Weinheim-Viernheim | BF Weinheim-Viernheim 2,35
 p:368215,368215,Christos Minokoglou,Christos Minokoglou,PBC Aalen,PBC Aalen 1 | PBC Aalen 2,35
+p:369214,369214,Claudio Severino,Claudio Severino,Tübinger BC,Tübinger BC | Tübinger BC 3,35
 n:dingyuan (michael) wan|PBV Rottweil,,Dingyuan (Michael) Wan,Dingyuan (Michael) Wan,PBV Rottweil,PBV Rottweil 2 | PBV Rottweil 3,35
 p:251376,251376,Ferhat Cayli,Ferhat Cayli,BC Neckarsulm,BC Neckarsulm 2,35
 p:367980,367980,Furkan Özkan,Furkan Özkan,BC Aalen | PBC Aalen,BC Aalen 5 | PBC Aalen 2,35
@@ -1537,7 +1538,6 @@ n:anton skalistiras|PP Karlsbad,,Anton Skalistiras (PP Karlsbad),Anton Skalistir
 n:armin reidel|BF Weinheim-Viernheim,,Armin Reidel (BF Weinheim-Viernheim),Armin Reidel,BF Weinheim-Viernheim,BF Weinheim-Viernheim 2,32
 n:bernd bergwitz|BBV Mannheim,,Bernd Bergwitz,Bernd Bergwitz,BBV Mannheim,BBV Mannheim 3,32
 n:birol caliskan|Fastbreakers Karlsruhe,,Birol Caliskan (Fastbreakers Karlsruhe),Birol Caliskan,Fastbreakers Karlsruhe,Fastbreakers Karlsruhe | Fastbreakers Karlsruhe 2,32
-p:369214,369214,Claudio Severino,Claudio Severino,Tübinger BC,Tübinger BC | Tübinger BC 3,32
 n:fabian glaser|PBC Trossingen,,Fabian Glaser,Fabian Glaser,PBC Trossingen,PBC Trossingen,32
 p:369052,369052,Fabian Hergesell,Fabian Hergesell,P&S Denzlingen,P&S Denzlingen 4,32
 n:fabian neglein|BC Weingarten,,Fabian Neglein (BC Weingarten),Fabian Neglein,BC Weingarten,BC Weingarten,32
@@ -1634,6 +1634,7 @@ p:368575,368575,Daniel Doulgeris,Daniel Doulgeris,BULL Leonberg-Höfingen,BULL L
 p:103842,103842,Dennis Rothaug,Dennis Rothaug,BV Villingen-Schwenningen,BV Villingen-Schwenningen 1 | BV Villingen-Schwenningen 2,29
 n:erich wohllaib|BF Bronnen,,Erich Wohllaib (BF Bronnen),Erich Wohllaib,BF Bronnen,BF Bronnen 2,29
 n:florian walther|PBC Bruchsal,,Florian Walther (PBC Bruchsal),Florian Walther,PBC Bruchsal,PBC Bruchsal 2 | PBC Bruchsal 3,29
+p:368517,368517,Hannes Reißner,Hannes Reißner,Tübinger BC,Tübinger BC | Tübinger BC 1 | Tübinger BC 2,29
 p:163386,163386,Holger Vier,Holger Vier,PBC Bruchsal,PBC Bruchsal 1,29
 n:jutta ute kreimes|BF Bruchsal,,Jutta Ute Kreimes (BF Bruchsal),Jutta Ute Kreimes,BF Bruchsal,BF Bruchsal 2 | BF Bruchsal 3,29
 p:368969,368969,Klaus Mülbert,Klaus Mülbert,PBV Schwetzingen,PBV Schwetzingen 7 | PBV Schwetzingen 8,29
@@ -1673,7 +1674,6 @@ n:freilos|PBC Biberach,,Freilos (PBC Biberach),Freilos,PBC Biberach,PBC Biberach
 n:georgios lykakis|Heidenheimer BC,,Georgios Lykakis,Georgios Lykakis,Heidenheimer BC,Heidenheimer BC 2,28
 n:gerald rastetter|Fastbreakers Karlsruhe,,Gerald Rastetter (Fastbreakers Karlsruhe),Gerald Rastetter,Fastbreakers Karlsruhe,Fastbreakers Karlsruhe 2 | Fastbreakers Karlsruhe 3,28
 n:gerhard koch|TV Cannstatt,,Gerhard Koch (TV Cannstatt),Gerhard Koch,TV Cannstatt,TV Cannstatt 2 | TV Cannstatt 3,28
-p:368517,368517,Hannes Reißner,Hannes Reißner,Tübinger BC,Tübinger BC | Tübinger BC 1 | Tübinger BC 2,28
 n:hanno bröcker|PBV Rottweil,,Hanno Bröcker (PBV Rottweil),Hanno Bröcker,PBV Rottweil,PBV Rottweil,28
 n:hasan yildirim|PBC Ochsenhausen,,Hasan Yildirim,Hasan Yildirim,PBC Ochsenhausen,PBC Ochsenhausen,28
 n:heiko difflipp|PBC Schwäbisch Hall,,Heiko Difflipp (PBC Schwäbisch Hall),Heiko Difflipp,PBC Schwäbisch Hall,PBC Schwäbisch Hall,28
@@ -2649,6 +2649,7 @@ n:driton sahiti|PP Böblingen,,Driton Sahiti,Driton Sahiti,PP Böblingen,PP Böb
 n:fabian geiger|PBV Schwetzingen,,Fabian Geiger,Fabian Geiger,PBV Schwetzingen,PBV Schwetzingen 5,10
 n:fabio sciuto|Fastbreakers Karlsruhe,,Fabio Sciuto,Fabio Sciuto,Fastbreakers Karlsruhe,Fastbreakers Karlsruhe 2,10
 n:franjo antunovic|SBSC Denkendorf,,Franjo Antunovic (SBSC Denkendorf),Franjo Antunovic,SBSC Denkendorf,SBSC Denkendorf 3,10
+n:frank|Tübinger BC,,Frank,Frank,Tübinger BC,Tübinger BC,10
 n:frank wagenmann|PBC Sand,,Frank Wagenmann (PBC Sand),Frank Wagenmann,PBC Sand,PBC Sand | PBC Sand 2,10
 n:gerald greene|PBC Pfedelbach,,Gerald Greene (PBC Pfedelbach),Gerald Greene,PBC Pfedelbach,PBC Pfedelbach 2,10
 p:351620,351620,Goran Antunovic,Goran Antunovic,Tübinger BC,Tübinger BC 1 | Tübinger BC 2,10
@@ -2726,7 +2727,6 @@ p:368999,368999,Christian Oest,Christian Oest,BBV Mannheim,BBV Mannheim 2 | BBV 
 p:369114,369114,Cuma Seker,Cuma Seker,BBV Mannheim,BBV Mannheim 2,9
 n:daniel klapper|PBC Nagoldtal,,Daniel Klapper (PBC Nagoldtal),Daniel Klapper,PBC Nagoldtal,PBC Nagoldtal 3,9
 p:368773,368773,Dragan Pajovic,Dragan Pajovic,BC Sindelfingen,BC Sindelfingen 7 | BC Sindelfingen 8,9
-n:frank|Tübinger BC,,Frank,Frank,Tübinger BC,Tübinger BC,9
 n:friedrich kamuf|BF Bruchsal,,Friedrich Kamuf,Friedrich Kamuf,BF Bruchsal,BF Bruchsal 2 | BF Bruchsal 3,9
 n:goran antunovic|Tübinger BC,,Goran Antunovic (Tübinger BC),Goran Antunovic,Tübinger BC,Tübinger BC | Tübinger BC 3,9
 n:harald thomas|PBC Fr. Lampertheim,,Harald Thomas,Harald Thomas,PBC Fr. Lampertheim,PBC Fr. Lampertheim 3,9
@@ -2945,6 +2945,7 @@ n:frank vorauer|SBSC Denkendorf,,Frank Vorauer (SBSC Denkendorf),Frank Vorauer,S
 p:164408,164408,Frank Weiß,Frank Weiß,BBC Plochingen,BBC Plochingen 1,6
 n:gero fähnle|BSV Filderstadt,,Gero Fähnle (BSV Filderstadt),Gero Fähnle,BSV Filderstadt,BSV Filderstadt 4,6
 n:gordon fenske|PBDC Kämpfelbach,,Gordon Fenske (PBDC Kämpfelbach),Gordon Fenske,PBDC Kämpfelbach,PBDC Kämpfelbach,6
+n:hadies|Tübinger BC,,Hadies,Hadies,Tübinger BC,Tübinger BC,6
 n:harald hoffert|BC Weingarten,,Harald Hoffert,Harald Hoffert,BC Weingarten,BC Weingarten,6
 n:herbert kieninger|BSC St. Georgen,,Herbert Kieninger,Herbert Kieninger,BSC St. Georgen,BSC St. Georgen 2,6
 n:hubert kratschmann|PBC Kirchheim/Teck,,Hubert Kratschmann,Hubert Kratschmann,PBC Kirchheim/Teck,PBC Kirchheim/Teck | PBC Kirchheim/Teck 2,6
@@ -3153,7 +3154,6 @@ n:gerald giessler|PBC Offenburg,,Gerald Gießler,Gerald Gießler,PBC Offenburg,P
 n:gerold birmili|BC Sindelfingen,,Gerold Birmili (BC Sindelfingen),Gerold Birmili,BC Sindelfingen,BC Sindelfingen 4,4
 n:grigorios pavlidis|PBC Schwäbisch Gmünd,,Grigorios Pavlidis (PBC Schwäbisch Gmünd),Grigorios Pavlidis,PBC Schwäbisch Gmünd,PBC Schwäbisch Gmünd 2,4
 p:369304,369304,Günter Bauer,Günter Bauer,PBC Ochsenhausen,PBC Ochsenhausen 4,4
-n:hadies|Tübinger BC,,Hadies,Hadies,Tübinger BC,Tübinger BC,4
 n:hanno bernauer|BC Dreiländereck,,Hanno  Bernauer,Hanno  Bernauer,BC Dreiländereck,BC Dreiländereck 2,4
 n:hans heuschmid|BF Bronnen,,Hans Heuschmid (BF Bronnen),Hans Heuschmid,BF Bronnen,BF Bronnen 2,4
 p:249433,249433,Hans Rothas,Hans Rothas,PBC Rastatt,PBC Rastatt 2,4
